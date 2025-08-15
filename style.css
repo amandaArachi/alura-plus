@@ -40,7 +40,7 @@ body {
 }
 
 .container__titulo {
-    font-size: 28px;
+    font-size: 1.75em;
     font-weight: 700;
 }
 
@@ -53,6 +53,7 @@ body {
     display: block;
     background-color: var(--cor-botao-colorido);
     color: var(--cor-primaria);
+    border: 2px solid var(--cor-botao-colorido);
     border-radius: 5px;
     padding: 1em;
     text-decoration: none;
@@ -75,7 +76,7 @@ body {
 }
 
 .container__aviso {
-    font-size: 12px;
+    font-size: 0.75em;
     color: var(--cor-scundaria);
 }
 
@@ -93,13 +94,13 @@ body {
 }
 
 .descricao__titulo {
-    font-size: 48px;
+    font-size: 3em;
     font-weight: 700;
     margin-bottom: 0.1em;
 }
 
 .descricao__paragrafo {
-    font-size: 16px;
+    font-size: 1em;
     color: var(--cor-scundaria);
 }
 
@@ -113,7 +114,7 @@ body {
 }
 
 .dispositivos__titulo {
-    font-size: 48px;
+    font-size: 2.82em;
     font-weight: 700;
     color: var(--font-pricipal);
 }
@@ -126,7 +127,7 @@ body {
 }
 
 .dispositivos__item {
-    font-size: 32px;
+    font-size: 2em;
     font-weight: 700;
 }
 
@@ -163,5 +164,41 @@ body {
 .rodape__paragrafo {
     margin: 1em 0;
     color: var(--cor-scundaria);
-    font-size: 14px;
+    font-size: 0.875em;
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        display: block;
+        background-image: none;
+    }
+
+    .container__img {
+        width: 50vw;
+    }
+
+    .container__caixa {
+        margin: 2em 2em;
+    }
+
+    .secundario {
+        margin: 0;
+        text-align: center;
+    }
+
+    .descricao__img {
+        width: 50vw;
+    }
+
+    .secundario__img {
+        width: 60vw;
+    }
+
+    .dispositivos__lista {
+        display: block;
+    }
+
+    .rodape__lista {
+        display: block;
+    }
 }
